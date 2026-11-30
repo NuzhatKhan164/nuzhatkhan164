@@ -18,7 +18,11 @@
       --border: #E5E0D8;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
     html { scroll-behavior: smooth; }
 
@@ -74,31 +78,63 @@
     .nav-links a:hover { color: var(--accent); }
 
     .hero {
-      padding: 56px 0 42px;
+      padding: 40px 0 36px;
       border-bottom: 1px solid var(--border);
+    }
+
+    .hero-banner {
+      background-image: linear-gradient(rgba(250, 248, 243, 0.86), rgba(250, 248, 243, 0.92)), url('Cover1.png');
+      background-size: cover;
+      background-position: center;
+      padding: 2.25rem 2rem;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-bottom: 22px;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1.75rem;
+    }
+
+    .hero-dp {
+      width: 132px;
+      height: 132px;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 50%;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.12);
+      flex-shrink: 0;
+      background-color: var(--accent-soft);
+    }
+
+    .hero-text {
+      max-width: 680px;
     }
 
     .eyebrow {
       font-size: 0.78rem;
       font-weight: 700;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--accent);
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     h1 {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: clamp(2.35rem, 4.5vw, 3.25rem);
+      font-size: clamp(2.3rem, 4.5vw, 3.2rem);
       line-height: 1.12;
-      margin-bottom: 14px;
+      margin-bottom: 10px;
     }
 
     .lead {
-      font-size: 1.05rem;
+      font-size: 1rem;
       color: var(--muted);
-      max-width: 780px;
-      margin-bottom: 24px;
+      line-height: 1.6;
     }
 
     .icon-btn-row {
@@ -296,25 +332,19 @@
 
   <main id="top" class="container">
     <section class="hero">
-      <div class="eyebrow">Applied AI · Computer Vision · Hardware-Software Co-Design · Sustainability</div>
-      <h1>Dr. Nuzhat Khan</h1>
-      <p class="lead">
-        Researcher working in several Artificial Intelligence domains, optical character recognition, explainable machine learning, FPGA/SoC and spectral CNN architectures, solar PV and demand flexibility analytics, and multivariate environmental modeling.
-      </p>
-<section class="hero-banner" style="background-image: linear-gradient(rgba(250, 248, 243, 0.86), rgba(250, 248, 243, 0.92)), url('Cover1.png'); background-size: cover; background-position: center; padding: 2.5rem 2rem; border-radius: 10px; border: 1px solid rgba(30, 41, 59, 0.12);">
-  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1.75rem;">
-    <img src="DP.jpg" alt="Dr. Nuzhat Khan" style="width: 132px; height: 132px; object-fit: cover; object-position: top center; border-radius: 50%; border: 3px solid #ffffff; box-shadow: 0 6px 18px rgba(15, 23, 42, 0.12); flex-shrink: 0;" />
-    <div style="max-width: 680px;">
-      <p style="font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 0.4rem 0; font-weight: 600;">
-        APPLIED AI · COMPUTER VISION · HARDWARE-SOFTWARE CO-DESIGN · SUSTAINABILITY
-      </p>
-      <h1 style="margin: 0 0 0.6rem 0;">Dr. Nuzhat Khan</h1>
-      <p style="margin: 0; line-height: 1.6;">
-        Researcher working on optical character recognition, explainable machine learning, FPGA/SoC and spectral CNN architectures, solar PV and demand flexibility analytics, and multivariate environmental modeling.
-      </p>
-    </div>
-  </div>
-</section>
+      <div class="hero-banner">
+        <div class="hero-content">
+          <img src="DP.jpg" alt="Dr. Nuzhat Khan" class="hero-dp" />
+          <div class="hero-text">
+            <div class="eyebrow">Applied AI · Computer Vision · Hardware-Software Co-Design · Sustainability</div>
+            <h1>Dr. Nuzhat Khan</h1>
+            <p class="lead">
+              Researcher working in applied artificial intelligence, optical character recognition, explainable machine learning, FPGA/SoC and spectral CNN architectures, solar PV and demand flexibility analytics, and multivariate environmental modeling.
+            </p>
+          </div>
+        </div>
+      </div>
+
       <div class="icon-btn-row">
         <a class="icon-btn icon-btn-primary" href="https://scholar.google.com/citations?user=eweQhKYAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
