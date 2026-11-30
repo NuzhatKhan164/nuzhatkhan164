@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Nuzhat Khan, PhD | Applied AI, Hardware-Software Co-Design &amp; Explainable ML</title>
+    <meta name="description" content="Academic portfolio of Dr. Nuzhat Khan, PhD — Postdoctoral Research Fellow at VeCAD Lab (UTM) and Visiting Researcher at School of Computing, National College of Ireland (Dublin).">
+
+    <!-- Editorial Typography: Cormorant Garamond & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                    },
+                    colors: {
+                        ivory: {
+                            50: '#FDFCFA',
+                            100: '#FAF8F5',
+                            200: '#F3EFE8',
+                        },
+                        oxford: {
+                            700: '#2A394A',
+                            800: '#1E2B38',
+                            900: '#16202A',
+                            950: '#0E151C',
+                        },
+                        brass: {
+                            50: '#FAF5EE',
+                            100: '#F2E6D5',
+                            200: '#E4CCA9',
+                            500: '#B5823E',
+                            600: '#9A6B2F',
+                            700: '#7D5523',
+                        },
+                        stoneborder: '#E5E0D8',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Font Awesome & Academicons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+</head>
+<body class="bg-ivory-100 text-oxford-900 font-sans antialiased selection:bg-brass-100 selection:text-oxford-900">
+
+    <!-- Top Brass Accent Rule -->
+    <div class="h-1 w-full bg-gradient-to-r from-oxford-900 via-brass-600 to-oxford-900"></div>
+
+    <!-- Sticky Refined Navigation -->
+    <header class="sticky top-0 z-50 bg-ivory-100/95 backdrop-blur-md border-b border-stoneborder transition-all">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 sm:h-18">
+                <!-- Monogram & Name -->
+                <a href="#about" class="flex items-center gap-3 group">
+                    <span class="w-9 h-9 rounded-lg bg-oxford-900 border border-brass-600/40 text-ivory-50 font-serif font-bold text-lg flex items-center justify-center tracking-wide group-hover:bg-brass-600 transition-colors">
+                        NK
+                    </span>
+                    <div>
+                        <span class="font-serif font-bold text-xl sm:text-2xl text-oxford-900 tracking-tight block leading-none">
+                            Dr. Nuzhat Khan
+                        </span>
+                        <span class="text-[11px] uppercase tracking-widest text-brass-700 font-semibold hidden sm:block mt-0.5">
+                            PhD &bull; Computer Science &amp; Engineering
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Links -->
+                <nav class="hidden md:flex items-center space-x-7 text-sm font-medium text-oxford-700">
+                    <a href="#about" class="hover:text-brass-600 transition-colors py-1">Biography</a>
+                    <a href="#research" class="hover:text-brass-600 transition-colors py-1">Research Pillars</a>
+                    <a href="#publications" class="hover:text-brass-600 transition-colors py-1">Publications</a>
+                    <a href="#honors" class="hover:text-brass-600 transition-colors py-1">Patents &amp; Honors</a>
+                    <a href="#contact" class="px-4 py-2 rounded-lg bg-oxford-900 text-ivory-50 hover:bg-brass-600 transition-colors shadow-xs">
+                        CV &amp; Contact
+                    </a>
+                </nav>
+
+                <!-- Mobile Navigation Button -->
+                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-lg text-oxford-900 hover:bg-ivory-200 focus:outline-none">
+                    <i class="fa-solid fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-stoneborder px-4 pt-2 pb-4 space-y-1 shadow-lg">
+            <a href="#about" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-oxford-900 hover:bg-ivory-100 hover:text-brass-600">Biography</a>
+            <a href="#research" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-oxford-900 hover:bg-ivory-100 hover:text-brass-600">Research Pillars</a>
+            <a href="#publications" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-oxford-900 hover:bg-ivory-100 hover:text-brass-600">Publications Archive</a>
+            <a href="#honors" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-oxford-900 hover:bg-ivory-100 hover:text-brass-600">Patents &amp; Honors</a>
+            <a href="#contact" class="mobile-link block px-3 py-2.5 mt-2 rounded-lg text-base font-medium bg-oxford-900 text-ivory-50 text-center hover:bg-brass-600">CV &amp; Contact</a>
+        </div>
+    </header>
+
+    <!-- Hero / Authoritative Academic Header & Biography -->
+    <section id="about" class="pt-12 pb-16 md:pt-20 md:pb-24 bg-gradient-to-b from-ivory-50 to-ivory-100 border-b border-stoneborder">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+                <!-- Left Column: Portrait & Scholarly Identifiers -->
+                <div class="lg:col-span-4 flex flex-col items-center text-center">
+                    <div class="relative p-1.5 rounded-2xl bg-white border border-stoneborder shadow-sm">
+                        <img 
+                            src="profile.jpg" 
+                            onerror="this.onerror=null; this.src='https://placehold.co/420x460/16202A/FAF8F5?text=Dr.+Nuzhat+Khan%2C+PhD';"
+                            alt="Dr. Nuzhat Khan, PhD" 
+                            class="w-52 h-56 sm:w-60 sm:h-64 rounded-xl object-cover bg-oxford-900"
+                        >
+                    </div>
+
+                    <p class="mt-3 text-xs text-oxford-700/80 bg-white border border-stoneborder px-3 py-1 rounded-full">
+                        <i class="fa-solid fa-camera text-brass-600 mr-1"></i> Place <code class="font-mono text-oxford-900">profile.jpg</code> in repo root
+                    </p>
+
+                    <!-- Scholarly Profile Links -->
+                    <div class="mt-5 w-full max-w-xs grid grid-cols-2 gap-2">
+                        <a href="https://scholar.google.com/citations?user=eweQhKYAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 px-3 py-2.5 rounded-lg bg-white border border-stoneborder text-oxford-900 text-xs font-semibold hover:border-brass-600 hover:text-brass-700 transition-all shadow-2xs">
+                            <i class="ai ai-google-scholar text-base text-brass-600"></i> Google Scholar
+                        </a>
+                        <a href="https://orcid.org/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 px-3 py-2.5 rounded-lg bg-white border border-stoneborder text-oxford-900 text-xs font-semibold hover:border-brass-600 hover:text-brass-700 transition-all shadow-2xs">
+                            <i class="ai ai-orcid text-base text-emerald-700"></i> ORCID
+                        </a>
+                        <a href="https://www.scopus.com/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 px-3 py-2.5 rounded-lg bg-white border border-stoneborder text-oxford-900 text-xs font-semibold hover:border-brass-600 hover:text-brass-700 transition-all shadow-2xs">
+                            <i class="ai ai-scopus text-base text-amber-700"></i> Scopus
+                        </a>
+                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 px-3 py-2.5 rounded-lg bg-white border border-stoneborder text-oxford-900 text-xs font-semibold hover:border-brass-600 hover:text-brass-700 transition-all shadow-2xs">
+                            <i class="fa-brands fa-linkedin text-base text-oxford-800"></i> LinkedIn
+                        </a>
+                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 px-3 py-2.5 rounded-lg bg-white border border-stoneborder text-oxford-900 text-xs font-semibold hover:border-brass-600 hover:text-brass-700 transition-all shadow-2xs">
+                            <i class="fa-brands fa-github text-base text-oxford-900"></i> GitHub
+                        </a>
+                        <a href="mailto:NKhan@staff.ncirl.ie" class="flex items-center justify-center gap-2 px-3 py-2.5 rounded-lg bg-oxford-900 text-ivory-50 text-xs font-semibold hover:bg-brass-600 transition-all shadow-2xs">
+                            <i class="fa-solid fa-envelope text-xs"></i> Direct Email
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Title, Affiliations, Executive Bio & Metrics -->
+                <div class="lg:col-span-8">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-brass-50 border border-brass-200 text-brass-700 text-xs font-semibold uppercase tracking-wider">
+                        <span class="w-1.5 h-1.5 rounded-full bg-brass-600"></span>
+                        Applied AI &bull; Hardware-Software Co-Design &bull; Explainable ML
+                    </div>
+
+                    <h1 class="mt-3 font-serif text-4xl sm:text-5xl font-bold text-oxford-900 tracking-tight leading-tight">
+                        Dr. Nuzhat Khan, <span class="italic font-semibold text-brass-700">PhD</span>
+                    </h1>
+
+                    <!-- Dual Institutional Affiliations -->
+                    <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                        <div class="bg-white border border-stoneborder rounded-xl p-4 shadow-2xs">
+                            <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brass-700">
+                                <i class="fa-solid fa-microchip"></i> Postdoctoral Research Fellow
+                            </div>
+                            <p class="mt-1 text-sm font-semibold text-oxford-900">
+                                VeCAD Lab, Faculty of Electrical Engineering
+                            </p>
+                            <p class="text-xs text-oxford-700 mt-0.5">
+                                Universiti Teknologi Malaysia (UTM)
+                            </p>
+                        </div>
+
+                        <div class="bg-white border border-stoneborder rounded-xl p-4 shadow-2xs">
+                            <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brass-700">
+                                <i class="fa-solid fa-building-columns"></i> Visiting Researcher &amp; Collaborator
+                            </div>
+                            <p class="mt-1 text-sm font-semibold text-oxford-900">
+                                School of Computing
+                            </p>
+                            <p class="text-xs text-oxford-700 mt-0.5">
+                                National College of Ireland (NCI), Dublin
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Executive Research Statement -->
+                    <div class="mt-6 space-y-3.5 text-oxford-800 text-sm sm:text-base leading-relaxed">
+                        <p>
+                            I am a computer science and engineering researcher working at the intersection of <strong class="font-semibold text-oxford-900">Applied Artificial Intelligence, Explainable Machine Learning (XAI), and Hardware-Software Co-Design</strong>. My research spans resource-efficient spectral convolutional neural networks, FPGA/ASIC hardware acceleration and AI-assisted Electronic Design Automation (EDA), fine-grained optical character verification, and interpretable environmental and energy forecasting systems.
+                        </p>
+                        <p>
+                            Through international research collaborations across Malaysia and Ireland, I design transparent, reproducible, and hardware-aware intelligent frameworks that bridge theoretical algorithmic rigor with deployable scientific and industrial engineering solutions.
+                        </p>
+                    </div>
+
+                    <!-- Scholarly Impact & Global Rankings Strip -->
+                    <div class="mt-7 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
+                        <div class="bg-white border border-stoneborder rounded-xl p-3 text-center">
+                            <div class="font-serif text-2xl font-bold text-oxford-900">1,000+</div>
+                            <div class="text-[11px] font-medium text-oxford-700 uppercase tracking-wide mt-0.5">Citations</div>
+                        </div>
+                        <div class="bg-white border border-stoneborder rounded-xl p-3 text-center">
+                            <div class="font-serif text-2xl font-bold text-oxford-900">12</div>
+                            <div class="text-[11px] font-medium text-oxford-700 uppercase tracking-wide mt-0.5">h-index</div>
+                        </div>
+                        <div class="bg-white border border-stoneborder rounded-xl p-3 text-center">
+                            <div class="font-serif text-2xl font-bold text-brass-700">2</div>
+                            <div class="text-[11px] font-medium text-oxford-700 uppercase tracking-wide mt-0.5">Accepted Patents</div>
+                        </div>
+                        <div class="bg-white border border-stoneborder rounded-xl p-3 text-center">
+                            <div class="font-serif text-lg font-bold text-oxford-900 leading-tight">#4 MY / #52</div>
+                            <div class="text-[11px] font-medium text-oxford-700 mt-0.5">Palm Research</div>
+                        </div>
+                        <div class="bg-white border border-stoneborder rounded-xl p-3 text-center">
+                            <div class="font-serif text-lg font-bold text-oxford-900 leading-tight">#19 MY / #101</div>
+                            <div class="text-[11px] font-medium text-oxford-700 mt-0.5">Sustainability</div>
+                        </div>
+                        <div class="bg-white border border-stoneborder rounded-xl p-3 text-center">
+                            <div class="font-serif text-lg font-bold text-brass-700 leading-tight">IEEE ECE</div>
+                            <div class="text-[11px] font-medium text-oxford-700 mt-0.5">Best Paper '25</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Research Pillars -->
+    <section id="research" class="py-16 md:py-20 bg-ivory-100 border-b border-stoneborder">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-8 border-b border-stoneborder">
+                <div>
+                    <span class="text-xs font-semibold uppercase tracking-widest text-brass-700">Research Agenda</span>
+                    <h2 class="mt-1 font-serif text-3xl sm:text-4xl font-bold text-oxford-900">Core Research Pillars</h2>
+                </div>
+                <p class="text-sm text-oxford-700 max-w-md">
+                    Four synergistic research tracks spanning interpretable algorithms, edge hardware acceleration, sustainability analytics, and low-resource computational linguistics.
+                </p>
+            </div>
+
+            <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Pillar 1 -->
+                <article class="bg-white rounded-2xl border border-stoneborder p-6 sm:p-7 hover:border-brass-600/60 transition-all shadow-2xs">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="w-11 h-11 rounded-xl bg-brass-50 border border-brass-200 text-brass-700 flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-eye"></i>
+                        </span>
+                        <span class="font-serif italic text-sm text-brass-700">Track 01</span>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-oxford-900">
+                        Applied AI, Computer Vision &amp; Explainable ML
+                    </h3>
+                    <p class="mt-2.5 text-sm text-oxford-700 leading-relaxed">
+                        Developing multi-classifier verification frameworks to resolve visually confusable character ambiguities in optical character recognition (OCR), alongside SHAP-interpretable machine learning pipelines and Koopman spectral certification for multi-agent systems.
+                    </p>
+                    <div class="mt-5 pt-4 border-t border-stoneborder/70 flex flex-wrap gap-1.5">
+                        <span class="px-2.5 py-1 rounded-md bg-ivory-100 border border-stoneborder text-oxford-800 text-xs font-medium">OCR Verification</span>
+                        <span class="px-2.5 py-1 rounded-md bg-ivory-100 border border-stoneborder text-oxford-800 text-xs font-medium">Explainable AI (SHAP)</span>
+                        <span class="px-2.5 py-1 rounded-md bg-ivory-100 border border-stoneborder text-oxford-800 text-xs font-medium">Multi-Agent Certification</span>
+                    </div>
+                </article>
+
+                <!-- Pillar 2 -->
+                <article class="bg-white rounded-2xl border border-stoneborder p-6 sm:p-7 hover:border-brass-600/60 transition-all shadow-2xs">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="w-11 h-11 rounded-xl bg-oxford-900 text-ivory-50 flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-microchip"></i>
+                        </span>
+                        <span class="font-serif italic text-sm text-brass-700">Track 02</span>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-oxford-900">
+                        Hardware-Software Co-Design, FPGA &amp; Spectral CNNs
+                    </h3>
+                    <p class="mt-2.5 text-sm text-oxford-700 leading-relaxed">
+                        Architecting end-to-end Discrete Cosine Transform (DCT) spectral convolutional neural networks, frequency-domain activations (ReLU-DCT, LASP), High-Level Synthesis (HLS) FPGA accelerators, and ML-driven Electronic Design Automation (EDA) for VLSI placement and MBIST estimation.
+                    </p>
+                    <div class="mt-5 pt-4 border-t border-stoneborder/70 flex flex-wrap gap-1.5">
+                        <span class="px-2.5 py-1 rounded-md bg-ivory-100 border border-stoneborder text-oxford-800 text-xs font-medium">Spectral DCT-CNNs</span>
+                        <span class="px-2.5 py-1 rounded-md bg-ivory-100 border border-stoneborder text-oxford-800 text-xs font-medium">FPGA &amp; HLS</span>
+                        <span class="px-2.5 py-1 rounded-md bg-ivory-100 border border-stoneborder text-oxford-800 text-xs font-medium">AI for EDA / VLSI</span>
+                    </div>
+                </article>
+
+                <!-- Pillar 3 -->
+                <article class="bg-white rounded-2xl border border-stoneborder p-6 sm:p-7 hover:border-brass-600/60 transition-all shadow-2xs">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="w-11 h-11 rounded-xl bg-brass-50 border border-brass-200 text-brass-700 flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-seedling"></i>
+                        </span>
+                        <span class="font-serif italic text-sm text-brass-700">Track 03</span>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-oxford-900">
+                        Climate-Smart Agriculture &amp; Sustainable Energy Systems
+                    </h3>
+                    <p class="mt-2.5 text-sm text-oxford-700 leading-relaxed">
+                        Building multivariate time-series and agro-climatic machine learning models for precision oil palm yield prediction, alongside techno-economic optimization and edge-cloud demand flexibility coordination for hybrid solar-PV renewable energy communities.
+                    </p>
+                    <div class="mt-5 pt-4 border-t border-stoneborder/70 flex flex-wrap gap-1.5">
+                        <span class="px-2.5 py-1 rounded-md bg-ivory-100 border border-stoneborder text-oxford-800 text-xs font-medium">Precision Agriculture</span>
+                        <span class="px-2.5 py-1 rounded-md bg-ivory-100 border border-stoneborder text-oxford-800 text-xs font-medium">Solar PV Forecasting</span>
+                        <span class="px-2.5 py-1 rounded-md bg-ivory-100 border border-stoneborder text-oxford-800 text-xs font-medium">Hybrid Microgrids</span>
+                    </div>
+                </article>
+
+                <!-- Pillar 4 -->
+                <article class="bg-white rounded-2xl border border-stoneborder p-6 sm:p-7 hover:border-brass-600/60 transition-all shadow-2xs">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="w-11 h-11 rounded-xl bg-oxford-900 text-ivory-50 flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-language"></i>
+                        </span>
+                        <span class="font-serif italic text-sm text-brass-700">Track 04</span>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-oxford-900">
+                        Urdu NLP &amp; Computational Linguistics
+                    </h3>
+                    <p class="mt-2.5 text-sm text-oxford-700 leading-relaxed">
+                        Investigating syntactic structure, word-order dynamics, and Zipfian empirical laws in low-resource languages through complex network analysis, standardized Urdu corpus construction, and supervised text classification benchmarks.
+                    </p>
+                    <div class="mt-5 pt-4 border-t border-stoneborder/70 flex flex-wrap gap-1.5">
+                        <span class="px-2.5 py-1 rounded-md bg-ivory-100 border border-stoneborder text-oxford-800 text-xs font-medium">Complex Networks</span>
+                        <span class="px-2.5 py-1 rounded-md bg-ivory-100 border border-stoneborder text-oxford-800 text-xs font-medium">Empirical Linguistics</span>
+                        <span class="px-2.5 py-1 rounded-md bg-ivory-100 border border-stoneborder text-oxford-800 text-xs font-medium">Urdu Corpus &amp; NLP</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Publications & Preprints Archive -->
+    <section id="publications" class="py-16 md:py-20 bg-ivory-50 border-b border-stoneborder">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 pb-6 border-b border-stoneborder">
+                <div>
+                    <span class="text-xs font-semibold uppercase tracking-widest text-brass-700">Scholarly Output</span>
+                    <h2 class="mt-1 font-serif text-3xl sm:text-4xl font-bold text-oxford-900">Publications &amp; Preprints Archive</h2>
+                    <p class="mt-1.5 text-sm text-oxford-700">
+                        Complete indexed bibliography across peer-reviewed journals, arXiv working papers, and international conference proceedings.
+                    </p>
+                </div>
+
+                <a href="https://scholar.google.com/citations?user=eweQhKYAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white border border-stoneborder text-oxford-900 text-xs font-semibold hover:border-brass-600 hover:text-brass-700 transition-all self-start lg:self-auto shadow-2xs">
+                    <i class="ai ai-google-scholar text-base text-brass-600"></i>
+                    <span>Verify Live Metrics on Google Scholar</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                </a>
+            </div>
+
+            <!-- Interactive Filter & Search Controls -->
+            <div class="mt-6 bg-white p-4 rounded-2xl border border-stoneborder shadow-2xs space-y-4">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+                    <!-- Category Tabs -->
+                    <div role="tablist" aria-label="Publication Categories" class="flex flex-wrap gap-1.5">
+                        <button type="button" data-cat="all" class="cat-btn active px-3.5 py-2 rounded-lg text-xs font-semibold bg-oxford-900 text-ivory-50 transition-all">
+                            All Works (<span id="count-all">0</span>)
+                        </button>
+                        <button type="button" data-cat="journal" class="cat-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-ivory-100 text-oxford-800 hover:bg-brass-50 hover:text-brass-700 transition-all">
+                            Journal Articles (<span id="count-journal">0</span>)
+                        </button>
+                        <button type="button" data-cat="preprint" class="cat-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-ivory-100 text-oxford-800 hover:bg-brass-50 hover:text-brass-700 transition-all">
+                            Preprints &amp; Working Papers (<span id="count-preprint">0</span>)
+                        </button>
+                        <button type="button" data-cat="conference" class="cat-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-ivory-100 text-oxford-800 hover:bg-brass-50 hover:text-brass-700 transition-all">
+                            Conference Proceedings (<span id="count-conference">0</span>)
+                        </button>
+                    </div>
+
+                    <!-- Search & Year Filter -->
+                    <div class="flex flex-col sm:flex-row gap-2.5">
+                        <div class="relative">
+                            <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-oxford-700/60 text-xs"></i>
+                            <input 
+                                type="text" 
+                                id="pub-search" 
+                                placeholder="Search title, author, venue..." 
+                                class="w-full sm:w-60 pl-8 pr-3 py-2 rounded-lg bg-ivory-100 border border-stoneborder text-xs text-oxford-900 placeholder-oxford-700/60 focus:outline-none focus:border-brass-600"
+                            >
+                        </div>
+                        <select id="pub-year" aria-label="Filter by Year" class="px-3 py-2 rounded-lg bg-ivory-100 border border-stoneborder text-xs font-medium text-oxford-900 focus:outline-none focus:border-brass-600">
+                            <option value="all">All Years</option>
+                            <option value="2026">2026</option>
+                            <option value="2025">2025</option>
+                            <option value="2024">2024</option>
+                            <option value="2023">2023</option>
+                            <option value="2022">2022</option>
+                            <option value="2021">2021</option>
+                            <option value="2019">2019 &amp; Earlier</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Active Results Counter -->
+                <div class="flex items-center justify-between text-xs text-oxford-700 pt-2 border-t border-stoneborder/60">
+                    <span>Showing <strong id="visible-count" class="text-oxford-900">0</strong> publications</span>
+                    <button type="button" id="reset-filters" class="hidden text-brass-700 hover:text-oxford-900 font-semibold">
+                        <i class="fa-solid fa-rotate-left mr-1"></i>Reset Filters
+                    </button>
+                </div>
+            </div>
+
+            <!-- Dynamic Publications Container -->
+            <div id="publications-container" class="mt-6 space-y-3.5"></div>
+
+            <!-- Empty Search State -->
+            <div id="empty-state" class="hidden mt-8 bg-white rounded-2xl border border-stoneborder p-10 text-center">
+                <i class="fa-regular fa-folder-open text-3xl text-brass-600 mb-3"></i>
+                <h3 class="font-serif text-xl font-bold text-oxford-900">No matching publications found</h3>
+                <p class="text-sm text-oxford-700 mt-1">Try adjusting your keyword search, category tab, or publication year filter.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Patents, Honors & Academic Service Section -->
+    <section id="honors" class="py-16 md:py-20 bg-ivory-100 border-b border-stoneborder">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="pb-8 border-b border-stoneborder">
+                <span class="text-xs font-semibold uppercase tracking-widest text-brass-700">Distinctions &amp; Stewardship</span>
+                <h2 class="mt-1 font-serif text-3xl sm:text-4xl font-bold text-oxford-900">Patents, Honors &amp; Academic Service</h2>
+            </div>
+
+            <!-- Accepted Patents Row -->
+            <div class="mt-10">
+                <h3 class="font-serif text-2xl font-bold text-oxford-900 flex items-center gap-2.5 mb-5">
+                    <i class="fa-solid fa-certificate text-brass-600 text-lg"></i>
+                    <span>Accepted Intellectual Property &amp; Patents (2)</span>
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-white rounded-2xl border border-stoneborder p-6 shadow-2xs relative overflow-hidden">
+                        <div class="absolute top-0 left-0 w-1 h-full bg-brass-600"></div>
+                        <span class="inline-block px-2.5 py-0.5 rounded-md bg-brass-50 border border-brass-200 text-brass-700 text-xs font-semibold mb-2">
+                            Accepted Patent &bull; Optical Character Recognition
+                        </span>
+                        <h4 class="font-serif text-xl font-bold text-oxford-900">
+                            Visual Character Disambiguation and Multi-Classifier Verification System for Optical Character Recognition
+                        </h4>
+                        <p class="mt-2 text-sm text-oxford-700 leading-relaxed">
+                            Patented verification architecture resolving visually similar character ambiguities in degraded and multi-font document recognition workflows.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-2xl border border-stoneborder p-6 shadow-2xs relative overflow-hidden">
+                        <div class="absolute top-0 left-0 w-1 h-full bg-oxford-900"></div>
+                        <span class="inline-block px-2.5 py-0.5 rounded-md bg-brass-50 border border-brass-200 text-brass-700 text-xs font-semibold mb-2">
+                            Accepted Patent &bull; Spectral Deep Learning
+                        </span>
+                        <h4 class="font-serif text-xl font-bold text-oxford-900">
+                            Spectral Convolutional Neural Network Architecture for Frequency-Domain Feature Extraction
+                        </h4>
+                        <p class="mt-2 text-sm text-oxford-700 leading-relaxed">
+                            Patented end-to-end discrete cosine transform spectral neural network topology enabling lightweight, hardware-efficient edge inference.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Honors & Academic Service Grid -->
+            <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Honors & Global Rankings -->
+                <div class="bg-white rounded-2xl border border-stoneborder p-6 sm:p-7 shadow-2xs">
+                    <h3 class="font-serif text-2xl font-bold text-oxford-900 flex items-center gap-2.5 mb-5">
+                        <i class="fa-solid fa-award text-brass-600 text-lg"></i>
+                        <span>Honors &amp; Top100 Scholar Rankings</span>
+                    </h3>
+                    <ul class="space-y-4 text-sm text-oxford-800">
+                        <li class="flex items-start gap-3">
+                            <span class="w-2 h-2 rounded-full bg-brass-600 mt-2 shrink-0"></span>
+                            <div>
+                                <p class="font-semibold text-oxford-900">2025 IEEE ECE Best Paper Award</p>
+                                <p class="text-oxford-700 text-xs mt-0.5">Awarded at the 2025 2nd International Conference on Electronic and Computer Engineering (ICECE) for FPGA-based CNN Design Space Exploration.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-2 h-2 rounded-full bg-brass-600 mt-2 shrink-0"></span>
+                            <div>
+                                <p class="font-semibold text-oxford-900">Top100 Scholar &mdash; #4 in Malaysia &amp; #52 Globally in Palm Research</p>
+                                <p class="text-oxford-700 text-xs mt-0.5">Recognized for high-impact machine learning and agro-climatic yield modeling contributions.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-2 h-2 rounded-full bg-brass-600 mt-2 shrink-0"></span>
+                            <div>
+                                <p class="font-semibold text-oxford-900">Top100 Scholar &mdash; #19 in Malaysia &amp; #101 Globally in Sustainability Research</p>
+                                <p class="text-oxford-700 text-xs mt-0.5">Recognized for sustained scholarly impact in renewable energy microgrids, climate-smart agriculture, and environmental analytics.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Academic Service & Editorial Peer Review -->
+                <div class="bg-white rounded-2xl border border-stoneborder p-6 sm:p-7 shadow-2xs">
+                    <h3 class="font-serif text-2xl font-bold text-oxford-900 flex items-center gap-2.5 mb-5">
+                        <i class="fa-solid fa-file-signature text-brass-600 text-lg"></i>
+                        <span>Academic Service &amp; Workshops</span>
+                    </h3>
+                    <ul class="space-y-4 text-sm text-oxford-800">
+                        <li class="flex items-start gap-3">
+                            <span class="w-2 h-2 rounded-full bg-oxford-900 mt-2 shrink-0"></span>
+                            <div>
+                                <p class="font-semibold text-oxford-900">Peer Reviewer for 25+ Web of Science &amp; Scopus-Indexed Journals</p>
+                                <p class="text-oxford-700 text-xs mt-0.5">Active referee across leading IEEE, Elsevier, Springer, and Wiley journals covering AI, Computer Vision, Electronic Design Automation, and Sustainable Energy.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-2 h-2 rounded-full bg-oxford-900 mt-2 shrink-0"></span>
+                            <div>
+                                <p class="font-semibold text-oxford-900">Research Methodology &amp; PRISMA Systematic Review Workshops</p>
+                                <p class="text-oxford-700 text-xs mt-0.5">Facilitating postgraduate and faculty workshops on PRISMA-compliant systematic literature reviews, reproducible ML workflows, and scholarly publishing.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum Vitae & Contact Footer -->
+    <footer id="contact" class="bg-oxford-900 text-ivory-200 py-14 md:py-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center pb-10 border-b border-oxford-700">
+                <div class="md:col-span-7">
+                    <span class="text-xs font-semibold uppercase tracking-widest text-brass-200">Academic Inquiries</span>
+                    <h2 class="mt-1 font-serif text-3xl sm:text-4xl font-bold text-ivory-50">Curriculum Vitae &amp; Contact</h2>
+                    <p class="mt-3 text-sm sm:text-base text-ivory-200/80 max-w-xl leading-relaxed">
+                        Available for research collaborations, European and international grant consortia, invited seminars, and editorial service in Applied AI, Hardware-Software Co-Design, and Explainable ML.
+                    </p>
+
+                    <div class="mt-6 flex flex-col sm:flex-row sm:items-center gap-4 text-sm">
+                        <a href="mailto:NKhan@staff.ncirl.ie" class="inline-flex items-center gap-2 text-brass-200 hover:text-white font-medium transition-colors">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>NKhan@staff.ncirl.ie</span>
+                        </a>
+                        <span class="hidden sm:inline text-oxford-700">&bull;</span>
+                        <span class="inline-flex items-center gap-2 text-ivory-200/80">
+                            <i class="fa-solid fa-location-dot text-brass-200"></i>
+                            <span>Dublin, Ireland &bull; Johor Bahru, Malaysia</span>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Download CV Box -->
+                <div class="md:col-span-5 flex flex-col sm:flex-row md:flex-col items-start sm:items-center md:items-end gap-3">
+                    <a href="Nuzhat_Khan_CV.pdf" download="Nuzhat_Khan_CV.pdf" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-brass-600 hover:bg-brass-500 text-white font-semibold text-sm shadow-lg transition-all w-full sm:w-auto">
+                        <i class="fa-solid fa-file-pdf text-base"></i>
+                        <span>Download Full Curriculum Vitae (PDF)</span>
+                    </a>
+                    <span class="text-xs text-ivory-200/60">
+                        Upload <code class="font-mono text-ivory-100">Nuzhat_Khan_CV.pdf</code> to enable direct download
+                    </span>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-ivory-200/60">
+                <p>&copy; <span id="year-now"></span> Dr. Nuzhat Khan, PhD. All rights reserved.</p>
+                <div class="flex flex-wrap items-center gap-5">
+                    <a href="#about" class="hover:text-ivory-50 transition-colors">Biography</a>
+                    <a href="#research" class="hover:text-ivory-50 transition-colors">Research Pillars</a>
+                    <a href="#publications" class="hover:text-ivory-50 transition-colors">Publications</a>
+                    <a href="#honors" class="hover:text-ivory-50 transition-colors">Patents &amp; Honors</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Structured Bibliography Data & Interactive Filtering Script -->
+    <script>
+        // Complete, Cleaned & Properly Separated Bibliography (38 Works)
+        const publicationsData = [
+            // 2026 Journal Articles
+            {
+                id: "alshareef2026reludct",
+                title: "ReLU-DCT and LASP: Real-valued frequency-domain activations and adaptive pooling for DCT-Based CNNs",
+                authors: "IY Alshareef, AAH Ab Rahman, AZ Shaameri, N Khan, MS Rusli, et al.",
+                venue: "Knowledge-Based Systems, 116018",
+                year: 2026,
+                citations: 4,
+                category: "journal",
+                bibtex: `@article{alshareef2026reludct,\n  title={ReLU-DCT and LASP: Real-valued frequency-domain activations and adaptive pooling for DCT-Based CNNs},\n  author={Alshareef, IY and Ab Rahman, AAH and Shaameri, AZ and Khan, Nuzhat and Rusli, MS},\n  journal={Knowledge-Based Systems},\n  pages={116018},\n  year={2026}\n}`
+            },
+            {
+                id: "alshareef2026endtoend",
+                title: "End-to-end discrete cosine transform integration in spectral convolutional neural networks for resource-efficient deep learning",
+                authors: "IY Alshareef, AAH Ab Rahman, N Khan, H Alqaraghuli",
+                venue: "Applied Soft Computing, 114599",
+                year: 2026,
+                citations: 3,
+                category: "journal",
+                bibtex: `@article{alshareef2026endtoend,\n  title={End-to-end discrete cosine transform integration in spectral convolutional neural networks for resource-efficient deep learning},\n  author={Alshareef, IY and Ab Rahman, AAH and Khan, Nuzhat and Alqaraghuli, H},\n  journal={Applied Soft Computing},\n  pages={114599},\n  year={2026}\n}`
+            },
+
+            // 2026 Preprints & Working Papers
+            {
+                id: "khan2026xaisolar",
+                title: "Explainable AI for Solar PV Power Forecasting: From Model Selection to Trustworthy, Reproducible Deployment",
+                authors: "N Khan, MP Bakht, AAHA Rahman, F Pallonetto, A Fahy, MK Hassan, et al.",
+                venue: "arXiv preprint arXiv:2611.25894",
+                year: 2026,
+                citations: 0,
+                category: "preprint",
+                url: "https://arxiv.org/abs/2611.25894",
+                bibtex: `@article{khan2026xaisolar,\n  title={Explainable AI for Solar PV Power Forecasting: From Model Selection to Trustworthy, Reproducible Deployment},\n  author={Khan, Nuzhat and Bakht, MP and Rahman, AAHA and Pallonetto, F and Fahy, A and Hassan, MK},\n  journal={arXiv preprint arXiv:2611.25894},\n  year={2026}\n}`
+            },
+            {
+                id: "fatima2026fpga",
+                title: "Energy-Efficient FPGA Implementation of an End-to-End Cosine-Domain CNN Using High-Level Synthesis",
+                authors: "S Fatima, AAHA Rahman, IY Alshareef, F Khodadadi, N Khan",
+                venue: "arXiv preprint arXiv:2610.39268",
+                year: 2026,
+                citations: 0,
+                category: "preprint",
+                url: "https://arxiv.org/abs/2610.39268",
+                bibtex: `@article{fatima2026fpga,\n  title={Energy-Efficient FPGA Implementation of an End-to-End Cosine-Domain CNN Using High-Level Synthesis},\n  author={Fatima, S and Rahman, AAHA and Alshareef, IY and Khodadadi, F and Khan, Nuzhat},\n  journal={arXiv preprint arXiv:2610.39268},\n  year={2026}\n}`
+            },
+            {
+                id: "khan2026ocr",
+                title: "Improving OCR Accuracy Through Multi-Classifier Verification of Visually Similar Characters",
+                authors: "N Khan, AAHA Rahman, MA Kamaruddin, MP Bakht, S Fatima, et al.",
+                venue: "arXiv preprint arXiv:2610.22726",
+                year: 2026,
+                citations: 0,
+                category: "preprint",
+                url: "https://arxiv.org/abs/2610.22726",
+                bibtex: `@article{khan2026ocr,\n  title={Improving OCR Accuracy Through Multi-Classifier Verification of Visually Similar Characters},\n  author={Khan, Nuzhat and Rahman, AAHA and Kamaruddin, MA and Bakht, MP and Fatima, S},\n  journal={arXiv preprint arXiv:2610.22726},\n  year={2026}\n}`
+            },
+            {
+                id: "teoh2026mbist",
+                title: "Automated Estimation of MBIST Area and Test Time in Heterogeneous Memory IPs via Stacked Ensemble Framework",
+                authors: "CJ Teoh, AAHA Rahman, JKH Wong, PA Prabagaran, MN Marsono, N Khan, et al.",
+                venue: "arXiv preprint arXiv:2608.19705",
+                year: 2026,
+                citations: 0,
+                category: "preprint",
+                url: "https://arxiv.org/abs/2608.19705",
+                bibtex: `@article{teoh2026mbist,\n  title={Automated Estimation of MBIST Area and Test Time in Heterogeneous Memory IPs via Stacked Ensemble Framework},\n  author={Teoh, CJ and Rahman, AAHA and Wong, JKH and Prabagaran, PA and Marsono, MN and Khan, Nuzhat},\n  journal={arXiv preprint arXiv:2608.19705},\n  year={2026}\n}`
+            },
+            {
+                id: "khan2026koopman",
+                title: "Certifying Collective Reasoning in Multi-Agent Systems via Koopman Spectral Analysis",
+                authors: "N Khan, I Dey",
+                venue: "arXiv preprint arXiv:2608.05956",
+                year: 2026,
+                citations: 0,
+                category: "preprint",
+                url: "https://arxiv.org/abs/2608.05956",
+                bibtex: `@article{khan2026koopman,\n  title={Certifying Collective Reasoning in Multi-Agent Systems via Koopman Spectral Analysis},\n  author={Khan, Nuzhat and Dey, I},\n  journal={arXiv preprint arXiv:2608.05956},\n  year={2026}\n}`
+            },
+
+            // 2026 Conference Proceedings
+            {
+                id: "bakht2026aeit",
+                title: "Edge-Cloud Middleware Architecture for Demand Flexibility Coordination in Sustainable Energy Communities",
+                authors: "MP Bakht, MA Aslam, F Pallonetto, N Khan, T O'Donnell, MR Habour",
+                venue: "2026 AEIT International Annual Conference (AEIT), 1–6",
+                year: 2026,
+                citations: 0,
+                category: "conference",
+                bibtex: `@inproceedings{bakht2026aeit,\n  title={Edge-Cloud Middleware Architecture for Demand Flexibility Coordination in Sustainable Energy Communities},\n  author={Bakht, MP and Aslam, MA and Pallonetto, F and Khan, Nuzhat and O'Donnell, T and Habour, MR},\n  booktitle={2026 AEIT International Annual Conference (AEIT)},\n  pages={1--6},\n  year={2026}\n}`
+            },
+            {
+                id: "khodadadi2026isci",
+                title: "Run-Time Configurable Spectral CNN Hardware Accelerator for Edge-AI Applications",
+                authors: "F Khodadadi, AAH Ab Rahman, S Sadiah, N Khan, MN Marsono, et al.",
+                venue: "2026 IEEE 8th Symposium on Computers & Informatics (ISCI), 1–6",
+                year: 2026,
+                citations: 0,
+                category: "conference",
+                bibtex: `@inproceedings{khodadadi2026isci,\n  title={Run-Time Configurable Spectral CNN Hardware Accelerator for Edge-AI Applications},\n  author={Khodadadi, F and Ab Rahman, AAH and Sadiah, S and Khan, Nuzhat and Marsono, MN},\n  booktitle={2026 IEEE 8th Symposium on Computers & Informatics (ISCI)},\n  pages={1--6},\n  year={2026}\n}`
+            },
+
+            // 2025 Journal Articles & Conferences
+            {
+                id: "bakht2025results",
+                title: "Advanced automated machine learning framework for photovoltaic power output prediction using environmental parameters and SHAP interpretability",
+                authors: "MP Bakht, MNH Mohd, BSKSMK Ibrahim, N Khan, UU Sheikh, et al.",
+                venue: "Results in Engineering 25, 103838",
+                year: 2025,
+                citations: 70,
+                category: "journal",
+                bibtex: `@article{bakht2025results,\n  title={Advanced automated machine learning framework for photovoltaic power output prediction using environmental parameters and SHAP interpretability},\n  author={Bakht, MP and Mohd, MNH and Ibrahim, BSKSMK and Khan, Nuzhat and Sheikh, UU},\n  journal={Results in Engineering},\n  volume={25},\n  pages={103838},\n  year={2025}\n}`
+            },
+            {
+                id: "khan2025slrtext",
+                title: "Systematic literature review of machine learning models and applications for text recognition",
+                authors: "N Khan, AAH Ab Rahman, SM Rizvi, IY Alshareef, MN Marsono, MP Bakht, et al.",
+                venue: "IEEE Access",
+                year: 2025,
+                citations: 21,
+                category: "journal",
+                bibtex: `@article{khan2025slrtext,\n  title={Systematic literature review of machine learning models and applications for text recognition},\n  author={Khan, Nuzhat and Ab Rahman, AAH and Rizvi, SM and Alshareef, IY and Marsono, MN and Bakht, MP},\n  journal={IEEE Access},\n  year={2025}\n}`
+            },
+            {
+                id: "alshareef2025nca",
+                title: "Lightweight and high-precision spectral convolutional neural network model for custom 94-class ASCII character recognition",
+                authors: "IY Alshareef, AAH Ab Rahman, N Khan, S Rusli, MSMMK Hassan, et al.",
+                venue: "Neural Computing and Applications 37, 16883–16904",
+                year: 2025,
+                citations: 11,
+                category: "journal",
+                bibtex: `@article{alshareef2025nca,\n  title={Lightweight and high-precision spectral convolutional neural network model for custom 94-class ASCII character recognition},\n  author={Alshareef, Ibrahim Y. and Ab Rahman, Ab Al-Hadi and Khan, Nuzhat and Rusli, S and Hassan, MSMMK},\n  journal={Neural Computing and Applications},\n  volume={37},\n  pages={16883--16904},\n  year={2025}\n}`
+            },
+            {
+                id: "alshareef2025array",
+                title: "A real-valued DCT-based spectral CNN architecture for efficient edge deep learning",
+                authors: "IY Alshareef, AAH Ab Rahman, MK Hassan, MS Rusli, N Khan, A Manzak, et al.",
+                venue: "Array, 100594",
+                year: 2025,
+                citations: 3,
+                category: "journal",
+                bibtex: `@article{alshareef2025array,\n  title={A real-valued DCT-based spectral CNN architecture for efficient edge deep learning},\n  author={Alshareef, IY and Ab Rahman, AAH and Hassan, MK and Rusli, MS and Khan, Nuzhat and Manzak, A},\n  journal={Array},\n  pages={100594},\n  year={2025}\n}`
+            },
+            {
+                id: "alshareef2025elektrika",
+                title: "Optimizing spectral activation functions for spectral convolutional neural networks: balancing efficiency and fidelity",
+                authors: "I Alshareef, AAH Ab Rahman, M Shahrizal, H Alqaraghuli, N Khan",
+                venue: "ELEKTRIKA-Journal of Electrical Engineering 24 (2), 176–183",
+                year: 2025,
+                citations: 2,
+                category: "journal",
+                bibtex: `@article{alshareef2025elektrika,\n  title={Optimizing spectral activation functions for spectral convolutional neural networks: balancing efficiency and fidelity},\n  author={Alshareef, I and Ab Rahman, AAH and Shahrizal, M and Alqaraghuli, H and Khan, Nuzhat},\n  journal={ELEKTRIKA-Journal of Electrical Engineering},\n  volume={24},\n  number={2},\n  pages={176--183},\n  year={2025}\n}`
+            },
+            {
+                id: "khan2025pothole",
+                title: "Pothole Detection and Classification Using Enhanced EfficientNet Optimized by Advanced Manta-Ray Algorithm",
+                authors: "MNA Khan, MNH Mohd, T Ab Rahman, N Khan, MP Bakht",
+                venue: "International Journal of Integrated Engineering 17 (5), 402–421",
+                year: 2025,
+                citations: 0,
+                category: "journal",
+                bibtex: `@article{khan2025pothole,\n  title={Pothole Detection and Classification Using Enhanced EfficientNet Optimized by Advanced Manta-Ray Algorithm},\n  author={Khan, MNA and Mohd, MNH and Ab Rahman, T and Khan, Nuzhat and Bakht, MP},\n  journal={International Journal of Integrated Engineering},\n  volume={17},\n  number={5},\n  pages={402--421},\n  year={2025}\n}`
+            },
+            {
+                id: "ming2025wirelength",
+                title: "Wirelength estimation for VLSI cell placement using hybrid statistical learning",
+                authors: "JNT Ming, AAH Ab Rahman, N Khan, MN Marsono, et al.",
+                venue: "Indonesian Journal of Electrical Engineering and Computer Science 37",
+                year: 2025,
+                citations: 0,
+                category: "journal",
+                bibtex: `@article{ming2025wirelength,\n  title={Wirelength estimation for VLSI cell placement using hybrid statistical learning},\n  author={Ming, Joyce Ng Ting and Ab Rahman, Ab Al-Hadi and Khan, Nuzhat and Marsono, MN},\n  journal={Indonesian Journal of Electrical Engineering and Computer Science},\n  volume={37},\n  year={2025}\n}`
+            },
+            {
+                id: "khan2025lenet",
+                title: "Design Space Exploration of FPGA-Based LeNet-5 CNN Using High-Level Synthesis (Best Paper Award)",
+                authors: "N Khan, AAH Ab Rahman, KH Yee, MNB Marsono, S Sadiah, MS Rusli",
+                venue: "2025 2nd International Conference on Electronic and Computer Engineering (ICECE)",
+                year: 2025,
+                citations: 0,
+                category: "conference",
+                bibtex: `@inproceedings{khan2025lenet,\n  title={Design Space Exploration of FPGA-Based LeNet-5 CNN Using High-Level Synthesis},\n  author={Khan, Nuzhat and Ab Rahman, AAH and Yee, KH and Marsono, MNB and Sadiah, S and Rusli, MS},\n  booktitle={2025 2nd International Conference on Electronic and Computer Engineering},\n  year={2025}\n}`
+            },
+
+            // 2024 Journal Articles & Conferences
+            {
+                id: "bakht2024optimal",
+                title: "Optimal design and performance analysis of hybrid renewable energy system for ensuring uninterrupted power supply during load shedding",
+                authors: "MP Bakht, MNH Mohd, UU Sheikh, N Khan",
+                venue: "IEEE Access 12, 5792–5813",
+                year: 2024,
+                citations: 21,
+                category: "journal",
+                bibtex: `@article{bakht2024optimal,\n  title={Optimal design and performance analysis of hybrid renewable energy system for ensuring uninterrupted power supply during load shedding},\n  author={Bakht, MP and Mohd, MNH and Sheikh, UU and Khan, Nuzhat},\n  journal={IEEE Access},\n  volume={12},\n  pages={5792--5813},\n  year={2024}\n}`
+            },
+            {
+                id: "khan2024climatesmart",
+                title: "Climate-smart agriculture: A path to sustainable food production",
+                authors: "N Khan, MA Kamaruddin, UU Sheikh, MP Bakht, MNH Mohd",
+                venue: "Journal of Natural Science Review 2 (Special Issue), 130–147",
+                year: 2024,
+                citations: 16,
+                category: "journal",
+                bibtex: `@article{khan2024climatesmart,\n  title={Climate-smart agriculture: A path to sustainable food production},\n  author={Khan, Nuzhat and Kamaruddin, MA and Sheikh, UU and Bakht, MP and Mohd, MNH},\n  journal={Journal of Natural Science Review},\n  volume={2},\n  number={Special Issue},\n  pages={130--147},\n  year={2024}\n}`
+            },
+            {
+                id: "bakht2024fluidmech",
+                title: "Application of machine learning to forecast solar photovoltaic output power",
+                authors: "MP Bakht, MNH Mohd, UU Sheikh, N Khan, M Gul",
+                venue: "Journal of Advanced Research in Fluid Mechanics and Thermal Sciences 120 (1), 1–12",
+                year: 2024,
+                citations: 5,
+                category: "journal",
+                bibtex: `@article{bakht2024fluidmech,\n  title={Application of machine learning to forecast solar photovoltaic output power},\n  author={Bakht, MP and Mohd, MNH and Sheikh, UU and Khan, Nuzhat and Gul, M},\n  journal={Journal of Advanced Research in Fluid Mechanics and Thermal Sciences},\n  volume={120},\n  number={1},\n  pages={1--12},\n  year={2024}\n}`
+            },
+            {
+                id: "karthick2024lowcost",
+                title: "Low-cost energy monitoring of grid connected solar photovoltaic systems",
+                authors: "A Karthick, CV Abarna, RD Robin, NH Khan, J Janani",
+                venue: "2024 IEEE Third International Conference on Power Electronics, Intelligent Control and Energy Systems",
+                year: 2024,
+                citations: 8,
+                category: "conference",
+                bibtex: `@inproceedings{karthick2024lowcost,\n  title={Low-cost energy monitoring of grid connected solar photovoltaic systems},\n  author={Karthick, A and Abarna, CV and Robin, RD and Khan, NH and Janani, J},\n  booktitle={2024 IEEE Third International Conference on Power Electronics, Intelligent Control and Energy Systems},\n  year={2024}\n}`
+            },
+            {
+                id: "bakht2024evpv",
+                title: "Impact of electric vehicles and photovoltaic systems on power grids: A comprehensive survey",
+                authors: "MP Bakht, MNH Mohd, UU Shaikh, N Khan",
+                venue: "AIP Conference Proceedings 3245 (1), 020002",
+                year: 2024,
+                citations: 2,
+                category: "conference",
+                bibtex: `@inproceedings{bakht2024evpv,\n  title={Impact of electric vehicles and photovoltaic systems on power grids: A comprehensive survey},\n  author={Bakht, MP and Mohd, MNH and Shaikh, UU and Khan, Nuzhat},\n  booktitle={AIP Conference Proceedings},\n  volume={3245},\n  number={1},\n  pages={020002},\n  year={2024}\n}`
+            },
+            {
+                id: "khan2024weather",
+                title: "Analysis of weather impacts on oil palm productivity",
+                authors: "N Khan, MA Kamaruddin, UU Sheikh, MP Bakht, MNH Mohd, et al.",
+                venue: "AIP Conference Proceedings 3245 (1), 060003",
+                year: 2024,
+                citations: 0,
+                category: "conference",
+                bibtex: `@inproceedings{khan2024weather,\n  title={Analysis of weather impacts on oil palm productivity},\n  author={Khan, Nuzhat and Kamaruddin, MA and Sheikh, UU and Bakht, MP and Mohd, MNH},\n  booktitle={AIP Conference Proceedings},\n  volume={3245},\n  number={1},\n  pages={060003},\n  year={2024}\n}`
+            },
+
+            // 2023 Journal Articles & Conferences
+            {
+                id: "bakht2023community",
+                title: "A community scale hybrid renewable energy system for sustainable power supply during load shedding",
+                authors: "MP Bakht, MNH Mohd, SM Ayob, N Khan, AL Bukar",
+                venue: "Indonesian Journal of Electrical Engineering and Computer Science 31 (1), 33–43",
+                year: 2023,
+                citations: 6,
+                category: "journal",
+                bibtex: `@article{bakht2023community,\n  title={A community scale hybrid renewable energy system for sustainable power supply during load shedding},\n  author={Bakht, MP and Mohd, MNH and Ayob, SM and Khan, Nuzhat and Bukar, AL},\n  journal={Indonesian Journal of Electrical Engineering and Computer Science},\n  volume={31},\n  number={1},\n  pages={33--43},\n  year={2023}\n}`
+            },
+            {
+                id: "khan2023zipf",
+                title: "Spotting Urdu stop words by Zipf's statistical approach",
+                authors: "N Khan, MP Bakht, MA Kamaruddin, UU Sheikh",
+                venue: "Computational Linguistics & Urdu NLP",
+                year: 2023,
+                citations: 6,
+                category: "conference",
+                bibtex: `@inproceedings{khan2023zipf,\n  title={Spotting Urdu stop words by Zipf's statistical approach},\n  author={Khan, Nuzhat and Bakht, MP and Kamaruddin, MA and Sheikh, UU},\n  year={2023}\n}`
+            },
+
+            // 2022 Journal Articles & Conferences
+            {
+                id: "khan2022plants",
+                title: "Prediction of oil palm yield using machine learning in the perspective of fluctuating weather and soil moisture conditions: Evaluation of a generic workflow",
+                authors: "N Khan, MA Kamaruddin, UU Sheikh, MH Zawawi, Y Yusup, et al.",
+                venue: "Plants 11 (13), 1697",
+                year: 2022,
+                citations: 70,
+                category: "journal",
+                bibtex: `@article{khan2022plants,\n  title={Prediction of oil palm yield using machine learning in the perspective of fluctuating weather and soil moisture conditions: Evaluation of a generic workflow},\n  author={Khan, Nuzhat and Kamaruddin, MA and Sheikh, UU and Zawawi, MH and Yusup, Y},\n  journal={Plants},\n  volume={11},\n  number={13},\n  pages={1697},\n  year={2022}\n}`
+            },
+            {
+                id: "bakht2022sustainability",
+                title: "The potential role of hybrid renewable energy system for grid intermittency problem: A techno-economic optimisation and comparative analysis",
+                authors: "MP Bakht, Z Salam, M Gul, W Anjum, MA Kamaruddin, N Khan, AL Bukar",
+                venue: "Sustainability 14 (21), 14045",
+                year: 2022,
+                citations: 57,
+                category: "journal",
+                bibtex: `@article{bakht2022sustainability,\n  title={The potential role of hybrid renewable energy system for grid intermittency problem: A techno-economic optimisation and comparative analysis},\n  author={Bakht, MP and Salam, Z and Gul, M and Anjum, W and Kamaruddin, MA and Khan, Nuzhat and Bukar, AL},\n  journal={Sustainability},\n  volume={14},\n  number={21},\n  pages={14045},\n  year={2022}\n}`
+            },
+            {
+                id: "bakht2022plosone",
+                title: "Techno-economic modelling of hybrid energy system to overcome the load shedding problem: A case study of Pakistan",
+                authors: "MP Bakht, Z Salam, AR Bhatti, UU Sheikh, N Khan, W Anjum",
+                venue: "PLoS ONE 17 (4), e0266660",
+                year: 2022,
+                citations: 38,
+                category: "journal",
+                bibtex: `@article{bakht2022plosone,\n  title={Techno-economic modelling of hybrid energy system to overcome the load shedding problem: A case study of Pakistan},\n  author={Bakht, MP and Salam, Z and Bhatti, AR and Sheikh, UU and Khan, Nuzhat and Anjum, W},\n  journal={PLoS ONE},\n  volume={17},\n  number={4},\n  pages={e0266660},\n  year={2022}\n}`
+            },
+            {
+                id: "khan2022jopr",
+                title: "Prediction of oil palm yield using machine learning: Comparison of linear and non-linear algorithms with multivariate time series data",
+                authors: "N Khan, MA Kamaruddin, UU Sheikh, et al.",
+                venue: "Journal of Oil Palm Research",
+                year: 2022,
+                citations: 2,
+                category: "journal",
+                bibtex: `@article{khan2022jopr,\n  title={Prediction of oil palm yield using machine learning: Comparison of linear and non-linear algorithms with multivariate time series data},\n  author={Khan, Nuzhat and Kamaruddin, MA and Sheikh, UU},\n  journal={Journal of Oil Palm Research},\n  year={2022}\n}`
+            },
+            {
+                id: "khan2022knn",
+                title: "Environment-based oil palm yield prediction using k-nearest neighbour regression",
+                authors: "N Khan, MA Kamaruddin, UU Sheikh, Y Yusup, MP Bakht",
+                venue: "2022 IEEE International Conference on Artificial Intelligence in Engineering and Technology (IICAIET)",
+                year: 2022,
+                citations: 12,
+                category: "conference",
+                bibtex: `@inproceedings{khan2022knn,\n  title={Environment-based oil palm yield prediction using k-nearest neighbour regression},\n  author={Khan, Nuzhat and Kamaruddin, MA and Sheikh, UU and Yusup, Y and Bakht, MP},\n  booktitle={2022 IEEE International Conference on Artificial Intelligence in Engineering and Technology (IICAIET)},\n  year={2022}\n}`
+            },
+            {
+                id: "khan2022yieldgap",
+                title: "Oil palm yield gap prediction using machine learning: a proof of concepts",
+                authors: "N Khan, MA Kamaruddin, UU Sheikh, Y Yusup, MP Bakht",
+                venue: "2022 14th International Conference on Mathematics, Actuarial Science, Computer Science and Statistics (MACS)",
+                year: 2022,
+                citations: 3,
+                category: "conference",
+                bibtex: `@inproceedings{khan2022yieldgap,\n  title={Oil palm yield gap prediction using machine learning: a proof of concepts},\n  author={Khan, Nuzhat and Kamaruddin, MA and Sheikh, UU and Yusup, Y and Bakht, MP},\n  booktitle={2022 14th International Conference on Mathematics, Actuarial Science, Computer Science and Statistics (MACS)},\n  year={2022}\n}`
+            },
+            {
+                id: "bakht2022icgecs",
+                title: "A solution to mitigate load shedding problem using hybrid energy system: Case study of Pakistan",
+                authors: "MP Bakht, Z Salam, N Khan, AL Bukar",
+                venue: "2022 International Conference on Green Energy, Computing and Sustainable Technology (GECOST)",
+                year: 2022,
+                citations: 2,
+                category: "conference",
+                bibtex: `@inproceedings{bakht2022icgecs,\n  title={A solution to mitigate load shedding problem using hybrid energy system: Case study of Pakistan},\n  author={Bakht, MP and Salam, Z and Khan, Nuzhat and Bukar, AL},\n  booktitle={2022 International Conference on Green Energy, Computing and Sustainable Technology (GECOST)},\n  year={2022}\n}`
+            },
+
+            // 2021 Journal Articles
+            {
+                id: "rashid2021ieeeaccess",
+                title: "A comprehensive review of crop yield prediction using machine learning approaches with special emphasis on palm oil yield prediction",
+                authors: "M Rashid, BS Bari, Y Yusup, MA Kamaruddin, N Khan",
+                venue: "IEEE Access 9, 63406–63439",
+                year: 2021,
+                citations: 499,
+                category: "journal",
+                bibtex: `@article{rashid2021ieeeaccess,\n  title={A comprehensive review of crop yield prediction using machine learning approaches with special emphasis on palm oil yield prediction},\n  author={Rashid, M and Bari, BS and Yusup, Y and Kamaruddin, MA and Khan, Nuzhat},\n  journal={IEEE Access},\n  volume={9},\n  pages={63406--63439},\n  year={2021}\n}`
+            },
+            {
+                id: "khan2021agriculture",
+                title: "Oil palm and machine learning: Reviewing one decade of ideas, innovations, applications, and gaps",
+                authors: "N Khan, MA Kamaruddin, UU Sheikh, Y Yusup, MP Bakht",
+                venue: "Agriculture 11 (9), 832",
+                year: 2021,
+                citations: 94,
+                category: "journal",
+                bibtex: `@article{khan2021agriculture,\n  title={Oil palm and machine learning: Reviewing one decade of ideas, innovations, applications, and gaps},\n  author={Khan, Nuzhat and Kamaruddin, MA and Sheikh, UU and Yusup, Y and Bakht, MP},\n  journal={Agriculture},\n  volume={11},\n  number={9},\n  pages={832},\n  year={2021}\n}`
+            },
+            {
+                id: "bakht2021appliedsciences",
+                title: "Stateflow-based energy management strategy for hybrid energy system to mitigate load shedding",
+                authors: "MP Bakht, Z Salam, AR Bhatti, W Anjum, SA Khalid, N Khan",
+                venue: "Applied Sciences 11 (10), 4601",
+                year: 2021,
+                citations: 40,
+                category: "journal",
+                bibtex: `@article{bakht2021appliedsciences,\n  title={Stateflow-based energy management strategy for hybrid energy system to mitigate load shedding},\n  author={Bakht, MP and Salam, Z and Bhatti, AR and Anjum, W and Khalid, SA and Khan, Nuzhat},\n  journal={Applied Sciences},\n  volume={11},\n  number={10},\n  pages={4601},\n  year={2021}\n}`
+            },
+            {
+                id: "khan2021twofold",
+                title: "Two-fold complex network approach to discover the impact of word-order in Urdu language",
+                authors: "N Khan, MP Bakht, MA Kamaruddin, UU Sheikh",
+                venue: "Indonesian Journal of Electrical Engineering and Computer Science 23, 10",
+                year: 2021,
+                citations: 2,
+                category: "journal",
+                bibtex: `@article{khan2021twofold,\n  title={Two-fold complex network approach to discover the impact of word-order in Urdu language},\n  author={Khan, Nuzhat and Bakht, MP and Kamaruddin, MA and Sheikh, UU},\n  journal={Indonesian Journal of Electrical Engineering and Computer Science},\n  volume={23},\n  pages={10},\n  year={2021}\n}`
+            },
+
+            // 2019 & Earlier Conference Proceedings
+            {
+                id: "khan2019complex",
+                title: "Complex Network of Urdu Language",
+                authors: "N Khan, MP Bakht, MJ Khan, A Samad",
+                venue: "2019 13th International Conference on Mathematics, Actuarial Science, Computer Science and Statistics (MACS)",
+                year: 2019,
+                citations: 1,
+                category: "conference",
+                bibtex: `@inproceedings{khan2019complex,\n  title={Complex Network of Urdu Language},\n  author={Khan, Nuzhat and Bakht, MP and Khan, MJ and Samad, A},\n  booktitle={2019 13th International Conference on Mathematics, Actuarial Science, Computer Science and Statistics (MACS)},\n  year={2019}\n}`
+            },
+            {
+                id: "khan2019corpus",
+                title: "Corpus construction and structure study of Urdu language using empirical laws",
+                authors: "N Khan, MP Bakht, RA Wagan",
+                venue: "International Conference on Computational Linguistics & Urdu NLP",
+                year: 2019,
+                citations: 2,
+                category: "conference",
+                bibtex: `@inproceedings{khan2019corpus,\n  title={Corpus construction and structure study of Urdu language using empirical laws},\n  author={Khan, Nuzhat and Bakht, MP and Wagan, RA},\n  year={2019}\n}`
+            },
+            {
+                id: "khan2019headlines",
+                title: "Urdu News Headline Text Classification by Using Different Machine Learning Algorithms",
+                authors: "N Khan, MP Bakht, RA Wagan",
+                venue: "Computational Linguistics & Text Mining Proceedings",
+                year: 2019,
+                citations: 2,
+                category: "conference",
+                bibtex: `@inproceedings{khan2019headlines,\n  title={Urdu News Headline Text Classification by Using Different Machine Learning Algorithms},\n  author={Khan, Nuzhat and Bakht, MP and Wagan, RA},\n  year={2019}\n}`
+            }
+        ];
+
+        // State Variables
+        let activeCategory = 'all';
+        let searchQuery = '';
+        let selectedYear = 'all';
+
+        // DOM Elements
+        const container = document.getElementById('publications-container');
+        const emptyState = document.getElementById('empty-state');
+        const visibleCountEl = document.getElementById('visible-count');
+        const resetBtn = document.getElementById('reset-filters');
+        const searchInput = document.getElementById('pub-search');
+        const yearSelect = document.getElementById('pub-year');
+        const catButtons = document.querySelectorAll('.cat-btn');
+
+        // Highlight Nuzhat Khan in author lists
+        function formatAuthors(authorStr) {
+            return authorStr
+                .replace(/\b(N Khan|Nuzhat Khan|NH Khan)\b/g, '<strong class="font-semibold text-oxford-900 underline decoration-brass-500/60 underline-offset-2">$1</strong>');
+        }
+
+        // Badge label helper
+        function getCategoryBadge(cat) {
+            if (cat === 'journal') {
+                return '<span class="px-2.5 py-0.5 rounded-md bg-oxford-900 text-ivory-50 text-[11px] font-semibold tracking-wide">Journal Article</span>';
+            }
+            if (cat === 'preprint') {
+                return '<span class="px-2.5 py-0.5 rounded-md bg-brass-50 border border-brass-200 text-brass-700 text-[11px] font-semibold tracking-wide">Preprint / Working Paper</span>';
+            }
+            return '<span class="px-2.5 py-0.5 rounded-md bg-ivory-200 border border-stoneborder text-oxford-800 text-[11px] font-semibold tracking-wide">Conference Proceeding</span>';
+        }
+
+        // Update Category Counts
+        function updateCategoryCounts() {
+            document.getElementById('count-all').textContent = publicationsData.length;
+            document.getElementById('count-journal').textContent = publicationsData.filter(p => p.category === 'journal').length;
+            document.getElementById('count-preprint').textContent = publicationsData.filter(p => p.category === 'preprint').length;
+            document.getElementById('count-conference').textContent = publicationsData.filter(p => p.category === 'conference').length;
+        }
+
+        // Render Publications List
+        function renderPublications() {
+            const filtered = publicationsData.filter(pub => {
+                const matchesCat = activeCategory === 'all' || pub.category === activeCategory;
+                const matchesYear = selectedYear === 'all'
+                    || (selectedYear === '2019' ? pub.year <= 2019 : pub.year.toString() === selectedYear);
+                const q = searchQuery.toLowerCase().trim();
+                const matchesSearch = !q
+                    || pub.title.toLowerCase().includes(q)
+                    || pub.authors.toLowerCase().includes(q)
+                    || pub.venue.toLowerCase().includes(q);
+                return matchesCat && matchesYear && matchesSearch;
+            });
+
+            visibleCountEl.textContent = filtered.length;
+
+            // Toggle reset button visibility
+            if (activeCategory !== 'all' || selectedYear !== 'all' || searchQuery.trim() !== '') {
+                resetBtn.classList.remove('hidden');
+            } else {
+                resetBtn.classList.add('hidden');
+            }
+
+            if (filtered.length === 0) {
+                container.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            container.innerHTML = filtered.map(pub => `
+                <article class="bg-white rounded-2xl border border-stoneborder p-5 sm:p-6 hover:border-brass-600/60 transition-all shadow-2xs">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                        <div class="flex flex-wrap items-center gap-2">
+                            ${getCategoryBadge(pub.category)}
+                            <span class="px-2.5 py-0.5 rounded-md bg-ivory-100 border border-stoneborder text-oxford-900 text-xs font-bold">
+                                ${pub.year}
+                            </span>
+                        </div>
+                        ${pub.citations > 0 ? `
+                            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-brass-50 border border-brass-200 text-brass-700 text-xs font-semibold">
+                                <i class="fa-solid fa-quote-left text-[10px]"></i> Cited by ${pub.citations}
+                            </span>
+                        ` : ''}
+                    </div>
+
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-oxford-900 leading-snug">
+                        ${pub.title}
+                    </h3>
+
+                    <p class="mt-1.5 text-xs sm:text-sm text-oxford-700">
+                        ${formatAuthors(pub.authors)}
+                    </p>
+
+                    <p class="mt-1 text-xs sm:text-sm italic text-brass-700 font-medium">
+                        ${pub.venue}
+                    </p>
+
+                    <div class="mt-4 pt-3 border-t border-stoneborder/60 flex flex-wrap items-center gap-2">
+                        ${pub.url ? `
+                            <a href="${pub.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-ivory-100 border border-stoneborder text-xs font-semibold text-oxford-900 hover:border-brass-600 hover:text-brass-700 transition-colors">
+                                <i class="ai ai-arxiv text-sm text-brass-700"></i> arXiv PDF
+                            </a>
+                        ` : `
+                            <a href="https://scholar.google.com/citations?user=eweQhKYAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-ivory-100 border border-stoneborder text-xs font-semibold text-oxford-900 hover:border-brass-600 hover:text-brass-700 transition-colors">
+                                <i class="ai ai-google-scholar text-sm text-brass-700"></i> Scholar Record
+                            </a>
+                        `}
+                        <button type="button" onclick="toggleBib('${pub.id}')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-ivory-100 border border-stoneborder text-xs font-semibold text-oxford-800 hover:border-brass-600 hover:text-brass-700 transition-colors">
+                            <i class="fa-solid fa-code text-brass-600"></i> BibTeX
+                        </button>
+                    </div>
+
+                    <div id="bib-${pub.id}" class="hidden mt-3 p-4 rounded-xl bg-oxford-900 text-ivory-100 font-mono text-xs overflow-x-auto">
+                        <div class="flex justify-between items-center mb-2 text-brass-200 font-sans">
+                            <span class="font-semibold">BibTeX Citation</span>
+                            <button type="button" onclick="copyBibText('${pub.id}', this)" class="px-2.5 py-1 rounded bg-oxford-800 hover:bg-brass-600 text-ivory-50 text-xs font-medium transition-colors">
+                                <i class="fa-regular fa-copy mr-1"></i>Copy Citation
+                            </button>
+                        </div>
+                        <pre id="code-${pub.id}" class="leading-relaxed">${pub.bibtex}</pre>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        // Event Listeners for Category Tabs
+        catButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                activeCategory = btn.getAttribute('data-cat');
+                catButtons.forEach(b => {
+                    b.classList.remove('bg-oxford-900', 'text-ivory-50');
+                    b.classList.add('bg-ivory-100', 'text-oxford-800');
+                });
+                btn.classList.add('bg-oxford-900', 'text-ivory-50');
+                btn.classList.remove('bg-ivory-100', 'text-oxford-800');
+                renderPublications();
+            });
+        });
+
+        // Search & Year Listeners
+        searchInput.addEventListener('input', (e) => {
+            searchQuery = e.target.value;
+            renderPublications();
+        });
+
+        yearSelect.addEventListener('change', (e) => {
+            selectedYear = e.target.value;
+            renderPublications();
+        });
+
+        resetBtn.addEventListener('click', () => {
+            activeCategory = 'all';
+            searchQuery = '';
+            selectedYear = 'all';
+            searchInput.value = '';
+            yearSelect.value = 'all';
+            catButtons.forEach(b => {
+                b.classList.remove('bg-oxford-900', 'text-ivory-50');
+                b.classList.add('bg-ivory-100', 'text-oxford-800');
+            });
+            catButtons[0].classList.add('bg-oxford-900', 'text-ivory-50');
+            catButtons[0].classList.remove('bg-ivory-100', 'text-oxford-800');
+            renderPublications();
+        });
+
+        // BibTeX Toggle & Safe Clipboard Copy
+        function toggleBib(id) {
+            const el = document.getElementById(`bib-${id}`);
+            if (el) el.classList.toggle('hidden');
+        }
+
+        function copyBibText(id, btn) {
+            const text = document.getElementById(`code-${id}`).innerText;
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            document.body.appendChild(textarea);
+            textarea.select();
+            try {
+                document.execCommand('copy');
+                const original = btn.innerHTML;
+                btn.innerHTML = '<i class="fa-solid fa-check mr-1"></i>Copied';
+                setTimeout(() => { btn.innerHTML = original; }, 2000);
+            } catch (err) {
+                console.error('Clipboard copy failed:', err);
+            }
+            document.body.removeChild(textarea);
+        }
+
+        // Mobile Navigation & Year Initialization
+        document.getElementById('year-now').textContent = new Date().getFullYear();
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Initial Render
+        updateCategoryCounts();
+        renderPublications();
+    </script>
+</body>
+</html>
